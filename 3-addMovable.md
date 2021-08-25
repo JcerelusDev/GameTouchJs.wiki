@@ -1,4 +1,4 @@
-###### addMovable()
+##### addMovable()
 
 That method allows us to build the swipe button.
 
