@@ -1,13 +1,13 @@
-##### How to use swipperJs
-To use swipperJs you need to initialize the (new Swiper) method.
+##### How to use swiperJs
+To use swiperJs you need to initialize the (new Swiper) method.
 
 
 ###### addContainer()
-That method allows us to build the swiper container.
+That method allows us to build the swipe container.
 
 ###### addMovable()
 
-That method allows us to build the swiper button.
+That method allows us to build the swipe button.
 
 where to place the button depends on you.
 
