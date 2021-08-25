@@ -12,21 +12,21 @@ direction.btncontainer.style.top="360px"
 
 function moveit(){
 if(left){
-console.log("left")
+console.log("goLeft")
 
 }
 
 if(right){
-console.log("right")
+console.log("goRight")
 }
 
 
 if(up){
-console.log("up")
+console.log("goUp")
 }
 
 if(down){
-console.log("down")
+console.log("goDown")
 }
 
 }
