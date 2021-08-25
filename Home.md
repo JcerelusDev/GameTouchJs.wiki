@@ -1,4 +1,4 @@
-#### Welcome to the swipreJs wiki!
+#### Welcome to the swiperJs wiki!
 
 #### swiperJs 
 is a lightweight library designed to create
