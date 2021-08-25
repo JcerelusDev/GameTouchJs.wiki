@@ -1,4 +1,4 @@
-###### addContainer()
+##### addContainer()
 That method allows us to build the swipe container.
 
 ```javascript
