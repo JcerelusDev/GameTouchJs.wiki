@@ -1,9 +1,9 @@
-##### What is the use of moveit
+##### What is the use of swipe
 
-Moveit is your controller function for top left bottom right direction.
+Swipe is your controller function for top left bottom right direction.
 
 ```javascript
-function moveit(){
+function swipe(){
 if(left){
 console.log("goLeft")
 
