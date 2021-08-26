@@ -11,7 +11,7 @@ direction.btncontainer.style.left="35%"
 direction.btncontainer.style.top="360px"
 
 
-function moveit(){
+function swipe(){
 if(left){
 console.log("goLeft")
 
