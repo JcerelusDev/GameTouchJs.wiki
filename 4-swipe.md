@@ -3,22 +3,24 @@
 Swipe is your controller function for top left bottom right direction.
 
 ```javascript
+setInterval(swipe,400/3)
+
 function swipe(){
-if(left){
+if(moveLeft){
 console.log("goLeft")
 
 }
 
-if(right){
+if(moveRight){
 console.log("goRight")
 }
 
 
-if(up){
+if(moveUp){
 console.log("goUp")
 }
 
-if(down){
+if(moveDown){
 console.log("goDown")
 }
 
