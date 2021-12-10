@@ -10,24 +10,24 @@ direction.addMovable(direction.movable)
 direction.btncontainer.style.left="35%"
 direction.btncontainer.style.top="360px"
 
-
+setInterval(swipe,400/3)
 function swipe(){
-if(left){
-console.log("goLeft")
+if(moveLeft){
+player.x-= player.vx
 
 }
 
-if(right){
-console.log("goRight")
+if(moveRight){
+player.x+= player.vx
 }
 
 
-if(up){
-console.log("goUp")
+if(moveUp){
+player.y-= player.vy
 }
 
-if(down){
-console.log("goDown")
+if(moveDown){
+player.y+= player.vy
 }
 
 }
