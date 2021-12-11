@@ -5,7 +5,7 @@ var direction = new Swiper()
 direction.addContainer(direction.btncontainer)
 direction.addMovable(direction.movable)
 
-/*You can position the button where ever yo want using the following code */
+/*You can position the button where ever you want, using the following code. : */
 
 direction.btncontainer.style.left="35%"
 direction.btncontainer.style.top="360px"
