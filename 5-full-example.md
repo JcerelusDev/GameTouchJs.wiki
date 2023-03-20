@@ -10,7 +10,7 @@ direction.addMovable(direction.movable)
 direction.btncontainer.style.left="35%"
 direction.btncontainer.style.top="360px"
 
-setInterval(swipe,400/3)
+
 function swipe(){
 if(moveLeft){
 player.x-= player.vx
@@ -33,3 +33,4 @@ player.y+= player.vy
 }
 
 ```
+Call swipe in your update function.
