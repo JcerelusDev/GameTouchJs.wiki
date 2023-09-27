@@ -1,6 +1,6 @@
-#### Welcome to the swiperJs wiki!
+#### Welcome to the GameTouchJs wiki!
 
-#### swiperJs 
+#### GameTouchJs 
 is a lightweight library designed to create
-a swiped button with fewer lines of codes.
+a button controller for mobile with fewer lines of codes.
 
