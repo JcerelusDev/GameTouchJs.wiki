@@ -13,20 +13,24 @@ direction.btncontainer.style.top="360px"
 
 function swipe(){
 if(moveLeft){
-player.x-= player.vx
+player.vx = - 1 // velocity x
+player.x+= player.vx
 
 }
 
 if(moveRight){
+player.vx = 1
 player.x+= player.vx
 }
 
 
 if(moveUp){
-player.y-= player.vy
+player.vy = -1 // velocity y
+player.y+= player.vy
 }
 
 if(moveDown){
+player.vy = 1
 player.y+= player.vy
 }
 
