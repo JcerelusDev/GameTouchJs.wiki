@@ -45,9 +45,9 @@ function jump(){
 
 ```
 
-#### How to access those button in order to know which one is pressed ?
+#### How to access those buttons in order to know which one is pressed ?
 
-We have four boolean available :
+We have four booleans available :
 1.- arrowL
 2.- arrowR
 3.- arrowU
