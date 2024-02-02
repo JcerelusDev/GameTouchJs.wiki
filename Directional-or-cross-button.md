@@ -48,9 +48,13 @@ function jump(){
 #### How to access those buttons in order to know which one is pressed ?
 
 We have four booleans available :
+
 1.- arrowL
+
 2.- arrowR
+
 3.- arrowU
+
 4.- arrowD
 
 In your update function do as follow :
