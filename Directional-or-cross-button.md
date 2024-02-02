@@ -19,11 +19,11 @@ directionals.container.style.left=0;
 
 #### What if i am making a side scroller where i don't need four direction ?
 
-You can only keep left and right button
+#####You can only keep left and right button
 
 ``` javascript
 directionals.container.children[2].style.display="none"; // for up
-directionals.container.children[3].style.display="none"; for down
+directionals.container.children[3].style.display="none"; //for down
 
 ```
 
