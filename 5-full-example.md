@@ -1,14 +1,14 @@
 #### Example :
 
 ```javascript
-var direction = new Swiper()
-direction.addContainer(direction.btncontainer)
-direction.addMovable(direction.movable)
+var controller = new Joystick()
+controller.addContainer(controler.btncontainer)
+controller.addMovable(controller.movable)
 
 /*You can position the button whereever you want, using the following code : */
 
-direction.btncontainer.style.left="35%"
-direction.btncontainer.style.top="360px"
+controller.btncontainer.style.left="35%"
+controler.btncontainer.style.top="360px"
 
 
 function swipe(){
