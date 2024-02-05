@@ -1,8 +1,8 @@
 ##### addMovable()
 
-That method allows us to build the swipe button.
+That method allows us to build the  button.
 
 where to place the button depends on you.
 ```javascript
-direction.addMovable(direction.movable)
+controller.addMovable(controller.movable)
 ```
