@@ -27,23 +27,6 @@ directionals.container.children[3].style.display="none"; //for down
 
 ```
 
-You can also keep the up arrow then use it as the jump button, reposition the button via javascript then attach jump event to it.
-
-#### Example :
-``` javascript
-directionals.container.children[2].style.left = x pixel; 
-directionals.container.children[2].style.top = y pixel; // for up
-directionals.container.children[3].style.display="none"; for down
-
-//attach event
-
-directionals.container.children[2].onclick = jump;
-
-function jump(){
-.... Your code
-}
-
-```
 
 #### How to access those buttons in order to know which one is pressed ?
 
