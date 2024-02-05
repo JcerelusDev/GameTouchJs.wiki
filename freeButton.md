@@ -25,5 +25,24 @@ let jumpbtn = new freeButton("jump")
   jumpbtn.container.onclick = jump
 
 ```
-It is important to give the id of jump to that specific button so it nay be treated as a jump button.
+It is important to give the id of jump to that specific button so it may be treated as a jump button.
 
+##### Other freeButton :
+```javascript
+ let firebtn = new freeButton(null,"feux.png",1)
+  firebtn.container.style.left ="245px";
+  firebtn.container.style.top ="200px";
+  firebtn.image.style.marginTop="8px"
+
+```
+
+##### What is the need of opacity ?
+
+There are some actions that might be default to the player, but there are others that the play may own related to its performance those buttons will be activated and then deactivated after a while.
+
+If the button opacity <=0.3 
+button trigger disabled
+Else
+button trigger enabled.
+
+All of that is up to the developer.
