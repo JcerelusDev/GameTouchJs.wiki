@@ -1,4 +1,4 @@
-### What is directional button ?
+### What is crossButton or  directional button ?
 As its name described ot , it is different from the swiper or joystick button, it it is not a circle, but a cross. 
 
 #### How to implement it ?
