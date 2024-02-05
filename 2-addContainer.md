@@ -1,6 +1,6 @@
 ##### addContainer()
-That method allows us to build the swipe container.
+That method allows us to build the joystick container.
 
 ```javascript
-direction.addContainer(direction.btncontainer)
+controller.addContainer(controller.btncontainer)
 ```
