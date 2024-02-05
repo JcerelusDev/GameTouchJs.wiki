@@ -27,6 +27,9 @@ directionals.container.children[3].style.display="none"; //for down
 
 ```
 
+#### For jump button learn bout freeButton next 
+
+
 
 #### How to access those buttons in order to know which one is pressed ?
 
