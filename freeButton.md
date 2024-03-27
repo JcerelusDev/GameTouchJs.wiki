@@ -53,7 +53,7 @@ freeButton has a new method called setLetter,
 it is used to create but like A , B the same as in game boy.
 Remember you can create as many as you need depending
  and your game play and design,you can use any letter, the letter doesn't
- matter because only the event attach to the is important to decide which action to perform,
+ matter because only the event attach to the button is important to decide which action to perform,
  in this case freeButton should have no parameter
 
 #### Example
