@@ -38,7 +38,7 @@ It is important to give the id of jump to that specific button so it may be trea
 
 ##### What is the need of opacity ?
 
-There are some actions that might be default to the player, but there are others that the play may own related to its performance those buttons will be activated and then deactivated after a while.
+There are some actions that might be default to the player, but there are others that the player may own related to its performance those buttons will be activated and then deactivated after a while.
 
 If the button opacity <=0.3 
 button trigger disabled
@@ -46,3 +46,31 @@ Else
 button trigger enabled.
 
 All of that is up to the developer.
+
+#### new Update
+
+freeButton has a new method called setLetter,
+it is used to create but like A , B the same as in game boy.
+Remember you can create as many as you need depending
+ and your game play and design,you can use any letter, the letter doesn't
+ matter because only the event attach to the is important to decide which action to perform,
+ in this case freeButton should have no parameter
+
+#### Example
+```javascript
+let jumpBtn = new freeButton()
+     jumpBtn.setLetter("A") // the chosen letter
+     jumpBtn.container.style.left="85%" // X position of your choice
+     jumpBtn.container.style.top="72%" // Y position of your choice
+
+// attach event
+jumpBtn.onclick = jump
+
+function jump(){
+// your code
+}
+
+```
+
+
+
